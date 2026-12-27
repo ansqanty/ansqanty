@@ -6,5 +6,5 @@
 <h1 align="center">𝗁𝗈𝗐’𝗌 𝗂𝗍 𝗀𝗈𝗂𝗇𝗀?</h1> 
 <h2 align="center"> · · ─────────────────────── ·.✦ · ─────────────────────── · · </h2>
 <p align=center>
-    .  ㅤ.  ㅤ. <a href="[https://t.me/cerium_info]" target="_blank" > 𝗂𝗇𝖿𝗈 </a> .  ㅤ.  ㅤ.
+    .  ㅤ.  ㅤ. <a href="https://t.me/cerium_info" target="_blank" > 𝗂𝗇𝖿𝗈 </a> .  ㅤ.  ㅤ.
 </p>
